@@ -1,16 +1,27 @@
-## Hi there 👋
+## ⚡ ELKSANZ Soluciones Eléctricas
 
-<!--
-**elksanz/elksanz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenido a **ELKSANZ Soluciones Eléctricas**, especialistas en **instalación, mantenimiento y servicio técnico eléctrico** para hogares, comercios e industrias.
 
-Here are some ideas to get you started:
+## 🏠 Nuestros servicios
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Instalaciones eléctricas residenciales y comerciales  
+- Mantenimiento preventivo y correctivo  
+- Diseño y montaje de redes eléctricas  
+- Iluminación interior y exterior  
+- Tableros, circuitos y conexiones  
+- Detección y solución de fallas eléctricas  
+
+## 💡 Por qué elegirnos
+- Personal calificado y con experiencia  
+- Cumplimiento y seguridad en cada proyecto  
+- Asesoría personalizada  
+- Atención rápida y confiable  
+
+## 📲 Contáctanos
+Habla directamente con nosotros por WhatsApp:  
+👉 [https://wa.me/573103404076](https://wa.me/573103404076)
+
+---
+
+**Energía segura, calidad que perdura ⚡**  
+© 2025 ELKSANZ Soluciones Eléctricas
